@@ -29,3 +29,15 @@ for item in items:
 
 print("CATEGORIES")
 top(category_counts,5)
+
+
+N = header.index("name")
+B = header.index("buy")
+price={}
+for item in items:
+    name= item[N]
+    buy_price = item[B]
+    if buy_price != "NA":
+        price[name]= int(buy_price)
+print("ITEMS:")
+top(price,5)
