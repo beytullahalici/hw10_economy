@@ -87,3 +87,16 @@ for item in items:
 
 print("SELL/BUY RATIOS:")
 top(the_rule,len(the_rule))
+
+target="Wallpaper"
+category_prices = {}
+
+for item in items:
+    category = item[C]
+    name = item[N]
+    buy_price = item[B]
+    if category == target and buy_price!="NA":
+        category_prices[name] = int(buy_price)
+
+print(f"TOP 5 MOST EXPENSIVE IN {target.upper()}:")
+top(category_prices,5)
